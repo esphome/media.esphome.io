@@ -17,14 +17,14 @@
   "author": "Open Home Foundation",
   "license": "Apache-2.0",
   "dependencies": {
-    "astro": "^7.4.11",
-    "marked": "^18.2.0"
+    "astro": "^7.4.13",
+    "marked": "^18.4.0"
   },
   "type": "module",
   "engines": {
     "node": ">=22.23.4"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   }
 }
